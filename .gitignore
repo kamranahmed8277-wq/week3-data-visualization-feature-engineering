@@ -13,8 +13,3 @@ __pycache__/
 # PyCharm
 .idea/
 
-# Output Images
-*.png
-
-# CSV outputs
-*.csv

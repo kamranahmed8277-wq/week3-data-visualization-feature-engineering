@@ -1,0 +1,44 @@
+Column,UniqueCategories,MissingPercent,DominantPercent,Strategy,Reason
+MSZoning,5,0.0,78.84,onehot_encode,Nominal variable with <=10 categories
+Street,2,0.0,99.59,drop,More than 50% missing values or one dominant category above 95%
+Alley,2,93.77,93.77,drop,More than 50% missing values or one dominant category above 95%
+LotShape,4,0.0,63.36,onehot_encode,Nominal variable with <=10 categories
+LandContour,4,0.0,89.79,onehot_encode,Nominal variable with <=10 categories
+Utilities,2,0.0,99.93,drop,More than 50% missing values or one dominant category above 95%
+LotConfig,5,0.0,72.05,onehot_encode,Nominal variable with <=10 categories
+LandSlope,3,0.0,94.66,onehot_encode,Nominal variable with <=10 categories
+Neighborhood,25,0.0,15.41,frequency_encode,Nominal variable with >10 categories
+Condition1,9,0.0,86.3,onehot_encode,Nominal variable with <=10 categories
+Condition2,8,0.0,98.97,drop,More than 50% missing values or one dominant category above 95%
+BldgType,5,0.0,83.56,onehot_encode,Nominal variable with <=10 categories
+HouseStyle,8,0.0,49.73,onehot_encode,Nominal variable with <=10 categories
+RoofStyle,6,0.0,78.15,onehot_encode,Nominal variable with <=10 categories
+RoofMatl,8,0.0,98.22,drop,More than 50% missing values or one dominant category above 95%
+Exterior1st,15,0.0,35.27,frequency_encode,Nominal variable with >10 categories
+Exterior2nd,16,0.0,34.52,frequency_encode,Nominal variable with >10 categories
+MasVnrType,3,59.73,59.73,drop,More than 50% missing values or one dominant category above 95%
+ExterQual,4,0.0,62.05,label_encode,Ordinal quality scale exists (ordered categories)
+ExterCond,5,0.0,87.81,label_encode,Ordinal quality scale exists (ordered categories)
+Foundation,6,0.0,44.32,onehot_encode,Nominal variable with <=10 categories
+BsmtQual,4,2.53,44.45,label_encode,Ordinal quality scale exists (ordered categories)
+BsmtCond,4,2.53,89.79,label_encode,Ordinal quality scale exists (ordered categories)
+BsmtExposure,4,2.6,65.27,onehot_encode,Nominal variable with <=10 categories
+BsmtFinType1,6,2.53,29.45,onehot_encode,Nominal variable with <=10 categories
+BsmtFinType2,6,2.6,86.03,onehot_encode,Nominal variable with <=10 categories
+Heating,6,0.0,97.81,drop,More than 50% missing values or one dominant category above 95%
+HeatingQC,5,0.0,50.75,label_encode,Ordinal quality scale exists (ordered categories)
+CentralAir,2,0.0,93.49,onehot_encode,Nominal variable with <=10 categories
+Electrical,5,0.07,91.37,onehot_encode,Nominal variable with <=10 categories
+KitchenQual,4,0.0,50.34,label_encode,Ordinal quality scale exists (ordered categories)
+Functional,7,0.0,93.15,onehot_encode,Nominal variable with <=10 categories
+FireplaceQu,5,47.26,47.26,label_encode,Ordinal quality scale exists (ordered categories)
+GarageType,6,5.55,59.59,onehot_encode,Nominal variable with <=10 categories
+GarageFinish,3,5.55,41.44,onehot_encode,Nominal variable with <=10 categories
+GarageQual,5,5.55,89.79,label_encode,Ordinal quality scale exists (ordered categories)
+GarageCond,5,5.55,90.82,label_encode,Ordinal quality scale exists (ordered categories)
+PavedDrive,3,0.0,91.78,onehot_encode,Nominal variable with <=10 categories
+PoolQC,3,99.52,99.52,drop,More than 50% missing values or one dominant category above 95%
+Fence,4,80.75,80.75,drop,More than 50% missing values or one dominant category above 95%
+MiscFeature,4,96.3,96.3,drop,More than 50% missing values or one dominant category above 95%
+SaleType,9,0.0,86.78,onehot_encode,Nominal variable with <=10 categories
+SaleCondition,6,0.0,82.05,onehot_encode,Nominal variable with <=10 categories
